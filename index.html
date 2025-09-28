@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet " href="style.css">
+    <link rel="stylesheet " href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script defer src="script.js"></script>
+
+    <title>Previsão do tempo</title>
+
+</head>
+<body>
+
+    <div id="container">
+
+        <form id="search">
+            <i class="fa-solid fa-location-dot"></i>
+            <input type="search" name="city_name" id="city_name" placeholder="Buscar cidade">
+            <button type="submit">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+        </form>
+
+        <div id="climate" >
+                
+            <h1 id="title">Rio de janeiro, BR</h1>
+                
+            <div id="info" >
+                <div id="temp">
+
+                    <img id="temp_img" src='http://openweathermap.org/img/wn/04d@2x.png'>
+                   
+                    <div>
+                        <p id="temp_value">
+                           <sup> 11</sup>
+                        </p>
+                        <p id="temp_description">
+                            ensolarado
+                         </p>
+                    </div> 
+             </div>
+
+             <div id="other_info">
+                <div class="info">
+                    <i id="temp_max_icon" class="fa-solid fa-temperature-high"></i>
+
+                    <div>
+                        <h2>Temp. max</h2>
+                        
+                        <p id="temp_max">
+                            34<sup>c</sup>
+                        </p>
+
+                    </div>
+                </div>
+
+                <div class="info">
+                    <i id="temp_min_icon" class="fa-solid fa-temperature-high"></i>
+
+                    <div>
+                        <h2>Temp. min</h2>
+                        
+                        <p id="temp_min">
+                            34<sup>c</sup>
+                        </p>
+
+                    </div>
+                </div>
+                <div class="info">
+                    <i id="humidity_icon" class="fa-solid fa-droplet"></i>
+
+                    <div>
+                        <h2>humidade</h2>
+                        
+                        <p id="humidity">
+                            20%
+                        </p>
+
+                    </div>
+                </div>
+                <div class="info">
+                    <i id="wind_icon" class="fa-solid fa-wind"></i>
+
+                    <div>
+                        <h2>vento</h2>
+                        
+                        <p id="wind">
+                            37 km/h
+                        </p>
+
+                    </div>
+                </div>
+
+             </div>
+
+         </div>
+            
+
+        </div>
+        <div id="alert"></div>
+    </div>
+    
+</body>
+</html>
